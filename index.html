@@ -1,33 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | NFT preview card component</title>
-
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
-
-  Equilibrium #3429
-
-  Our Equilibrium collection promotes balance and calm.
-
-  0.041 ETH
-  3 days left
-  
-  Creation of Jules Wyvern
-
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
-</body>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <title>Frontend Mentor | NFT preview card component</title>
+  </head>
+  <body>
+    <div class="card">
+      <div class="card__img">
+        <img src="./images/image-equilibrium.jpg" alt="NFT image" />
+        <div class="card__overlay"></div>
+        <img src="./images/icon-view.svg" alt="eye image" class="card__eye" />
+      </div>
+      <div class="card__content">
+        <h2 class="card__title card__title--active">Equilibrium #3429</h2>
+        <p class="card__description">
+          Our Equilibrium collection promotes balance and calm.
+        </p>
+        <div class="card__details">
+          <div class="card__price">
+            <img
+              src="./images/icon-ethereum.svg"
+              alt="ethereum icon"
+              class="card__icon"
+            />
+            <span class="card__value">0.041 ETH</span>
+          </div>
+          <div class="card__time">
+            <img
+              src="./images/icon-clock.svg"
+              alt="clock icon"
+              class="card__icon"
+            />
+            <span class="card__left">3 days left</span>
+          </div>
+        </div>
+        <div class="card__creator">
+          <img
+            src="./images/image-avatar.png"
+            alt="avatar image"
+            class="card__avatar"
+          />
+          <span class="card__creation"
+            >Creation of
+            <a href="" class="card__link card__link--active"
+              >Jules Wyvern</a
+            ></span
+          >
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
